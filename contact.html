@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Paris Explorer</title>
+    <meta name="description" content="Get in touch with Paris Explorer for personalized itinerary advice.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Paris Explorer</a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="things-to-do.html">Things to Do</a></li>
+                <li><a href="food.html">Food & Dining</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="section-title">Get in Touch</h1>
+        <p style="text-align: center; margin-bottom: 2rem;">Need help planning your Paris itinerary? Have a question about vegan spots? Fill out the form below!</p>
+
+        <div class="contact-container">
+            <form action="#" method="POST" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="interest">Primary Interest in Paris</label>
+                    <select id="interest" name="interest">
+                        <option value="">-- Select an Interest --</option>
+                        <option value="museums">Museums & History</option>
+                        <option value="food">Food & Dining (General)</option>
+                        <option value="vegan">Vegan / Vegetarian Dining</option>
+                        <option value="romantic">Romantic Getaways</option>
+                        <option value="shopping">Fashion & Shopping</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Tell us how we can help you explore Paris..."></textarea>
+                </div>
+
+                <button type="submit" class="btn form-submit">Send Inquiry</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Paris Explorer. All rights reserved.</p>
+        <p>Images sourced from <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> (Royalty-Free).</p>
+    </footer>
+</body>
+</html>
